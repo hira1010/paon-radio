@@ -2,13 +2,13 @@
   "account": "account1",
   "label": "パオン",
   "service": "Muse",
-  "weekly_used_percent": 82,
-  "weekly_left_percent": 18,
+  "weekly_used_percent": 83,
+  "weekly_left_percent": 17,
   "resets_at": "2026-12-28T14:20:00+09:00",
   "resets_in_days": 4,
-  "updated_at": "2026-12-24T19:10:49+09:00",
+  "updated_at": "2026-12-24T19:25:52+09:00",
   "bonus_used_percent": 11,
   "bonus_left_percent": 89,
-  "bonus_tokens_left_billion": 14.0,
-  "bonus_tokens_left_oku": 140
+  "bonus_tokens_left_billion": 14.2,
+  "bonus_tokens_left_oku": 142
 }
