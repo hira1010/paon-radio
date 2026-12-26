@@ -2,9 +2,9 @@
   "account": "account2",
   "label": "レミ",
   "service": "Muse",
-  "weekly_used_percent": 93,
-  "weekly_left_percent": 7,
+  "weekly_used_percent": 95,
+  "weekly_left_percent": 5,
   "resets_at": "2026-12-28T09:55:00+09:00",
   "resets_in_days": 2,
-  "updated_at": "2026-12-26T19:01:07+09:00"
+  "updated_at": "2026-12-26T21:57:35+09:00"
 }
